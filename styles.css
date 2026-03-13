@@ -1,0 +1,33 @@
+.bold-scrollbar {
+    --scrollbar-width: 50px;
+    scrollbar-width: var(--scrollbar-width);
+    scrollbar-color: #6b9e3f #2d5016;
+}
+
+.bold-scrollbar::-webkit-scrollbar {
+    width: var(--scrollbar-width) !important;
+    height: var(--scrollbar-width) !important;
+}
+
+.bold-scrollbar::-webkit-scrollbar-track {
+    background: #2d5016 !important;
+    border-radius: 25px !important;
+}
+
+.bold-scrollbar::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #4a7c28 0%, #6b9e3f 50%, #8bc34a 100%) !important;
+    border-radius: 25px !important;
+    border: 2px solid #2d5016 !important;
+}
+
+.bold-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #5a8c38 0%, #7bae4f 50%, #9bd35a 100%) !important;
+}
+
+.bold-scrollbar::-webkit-scrollbar-thumb:active {
+    background: linear-gradient(180deg, #4a7c28 0%, #6b9e3f 50%, #8bc34a 100%) !important;
+}
+
+.bold-scrollbar::-webkit-scrollbar-corner {
+    background: #2d5016 !important;
+}
